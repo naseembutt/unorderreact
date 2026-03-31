@@ -1,0 +1,29 @@
+export default function ListB() {
+  return (
+    <ul>
+      <li>B
+        <ol>
+          <li>B1</li>
+          <li>B2
+            <ul style={{ listStyleType: 'square', marginLeft: '20px' }}>
+              <li>B2a
+                <ul style={{ listStyleType: 'square', marginLeft: '20px' }}>
+                  <li>B2aa</li>
+                  <li>B2ab</li>
+                </ul>
+              </li>
+              <li>B2b</li>
+              <li>B2c</li>
+            </ul>
+          </li>
+          <li>B3
+            <ol>
+              <li>B31</li>
+              <li>B32</li>
+            </ol>
+          </li>
+        </ol>
+      </li>
+    </ul>
+  );
+}
